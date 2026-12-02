@@ -21,11 +21,11 @@ img{width:100%;border-radius:18px;margin-top:15px}
 <div class="card hidden" id="p2"><h1>استنى استنى! 👀</h1><p>الجواب ده سر.. اكتبي الباسورد</p><p><b>التلميح:</b> تاريخ ميلادي أنا 😂</p><input id="pw" type="password" placeholder="اكتبي الباسورد"><br><button onclick="check()">افتحي الجواب 💌</button><p id="err" style="color:red"></p></div>
 <div class="card hidden" id="p3"><h1>لبطوطة حبيبتي 💓🫂</h1><div class="msg">عارفه انك متضايقه دلوقتي والدنيا مش احسن حاجة معانا احنا الاتنين بس حبيت افرحك وافكرك ان كل دي اختبارات من ربنا وكل حاجه هتعدي طول م احنا سوا وخليكي عارفه دايما اني بحبك اوي وعمري م هتخلى عنك 💓🫂، ربنا يخليكي ليا يحبيبتي يارب ويديمك اجمل نعمة فحياتي ينورعيني 💓🫂🌎</div>
 <p>— من يارا 💓</p>
-<img src="pic1.jpg"><div class="cap">أحلى يوم معاكي 💓</div>
-<img src="pic2.jpg"><div class="cap">ضحكتك بتهون عليا كل حاجة 🫂</div>
-<img src="pic3.jpg"><div class="cap">أحلى صاحبة في الدنيا 🌎</div>
-<img src="pic4.jpg"><div class="cap">كل سنة وانتي طيبة يا نور عيني 🎂</div>
-<img src="pic5.jpg"><div class="cap">بحبك اوي وعمري ما هتخلى عنك 💓</div>
+<img src="0e36e7a8-a5a4-42c5-8749-ace9c19bd95a.jpeg"><div class="cap">أحلى يوم معاكي 💓</div>
+<img src="939903e7-d3d4-44af-b05e-b14c3b6436ab.jpeg"><div class="cap">ضحكتك بتهون عليا كل حاجة 🫂</div>
+<img src="9cadbd96-f4fe-4383-a255-4b0a2ebcc0d2.jpeg"><div class="cap">أحلى صاحبة في الدنيا 🌎</div>
+<img src="d4519ea0-7ee1-4244-97a8-94dfe479aa74.jpeg"><div class="cap">كل سنة وانتي طيبة يا نور عيني 🎂</div>
+<img src="ed049906-a75f-4e7d-b1ec-c296a8260f7d.jpeg"><div class="cap">بحبك اوي وعمري ما هتخلى عنك 💓</div>
 </div>
 <script>
 function show(id){document.querySelectorAll('.card').forEach(c=>c.classList.add('hidden'));document.getElementById(id).classList.remove('hidden')}
