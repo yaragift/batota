@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هدية لبطوطة 💓</title>
+<style>
+body{font-family:Arial;text-align:center;background:#ffeef5;margin:0;padding:15px}
+.card{background:white;max-width:420px;margin:30px auto;padding:25px;border-radius:25px;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+h1{color:#ff4d8d;font-size:24px}
+input{padding:12px;width:85%;border-radius:12px;border:2px solid #ffb3cd;text-align:center;font-size:18px}
+button{background:#ff4d8d;color:white;border:none;padding:12px 25px;border-radius:12px;font-size:16px;margin-top:15px;cursor:pointer}
+.hidden{display:none}
+.msg{font-size:18px;line-height:1.9;color:#444}
+img{width:100%;border-radius:18px;margin-top:15px}
+.cap{color:#ff4d8d;font-weight:bold;margin:5px 0 20px}
+</style>
+</head>
+<body>
+<div class="card" id="p1"><h1>عملالك هدية تحفة يا بطوطة 💓</h1><p>افتحيها بسرعة 🫂</p><button onclick="show('p2')">افتحي الهدية 🎁</button></div>
+<div class="card hidden" id="p2"><h1>استنى استنى! 👀</h1><p>الجواب ده سر.. اكتبي الباسورد</p><p><b>التلميح:</b> تاريخ ميلادي أنا 😂</p><input id="pw" type="password" placeholder="اكتبي الباسورد"><br><button onclick="check()">افتحي الجواب 💌</button><p id="err" style="color:red"></p></div>
+<div class="card hidden" id="p3"><h1>لبطوطة حبيبتي 💓🫂</h1><div class="msg">عارفه انك متضايقه دلوقتي والدنيا مش احسن حاجة معانا احنا الاتنين بس حبيت افرحك وافكرك ان كل دي اختبارات من ربنا وكل حاجه هتعدي طول م احنا سوا وخليكي عارفه دايما اني بحبك اوي وعمري م هتخلى عنك 💓🫂، ربنا يخليكي ليا يحبيبتي يارب ويديمك اجمل نعمة فحياتي ينورعيني 💓🫂🌎</div>
+<p>— من يارا 💓</p>
+<img src="pic1.jpg"><div class="cap">أحلى يوم معاكي 💓</div>
+<img src="pic2.jpg"><div class="cap">ضحكتك بتهون عليا كل حاجة 🫂</div>
+<img src="pic3.jpg"><div class="cap">أحلى صاحبة في الدنيا 🌎</div>
+<img src="pic4.jpg"><div class="cap">كل سنة وانتي طيبة يا نور عيني 🎂</div>
+<img src="pic5.jpg"><div class="cap">بحبك اوي وعمري ما هتخلى عنك 💓</div>
+</div>
+<script>
+function show(id){document.querySelectorAll('.card').forEach(c=>c.classList.add('hidden'));document.getElementById(id).classList.remove('hidden')}
+function check(){if(document.getElementById('pw').value==='1152008'){show('p3')}else{document.getElementById('err').innerText='الباسورد غلط يا بطوطة 😂 جربي تاني'}}
+</script>
+</body>
+</html>
